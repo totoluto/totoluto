@@ -75,6 +75,7 @@ def card():
 	scene, patterns = river()
 	gradients = gradient('sky', '#13132e', '#363f93', '#8765c2', '#ff9fb4', '#ffbcac', '#35305f', '#17182d', '#151327')
 	gradients += gradient('moon', '#fffef4', '#ffe4cb', '#ffa8aa')
+	gradients += gradient('ridge', '#B483BC', '#8662A6')
 	gradients += gradient('water', '#9869ab', '#49499e', '#262657', '#121427')
 	gradients += '''<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#101228" stop-opacity="0"/><stop offset=".32" stop-color="#101228"/><stop offset="1" stop-color="#191630"/></linearGradient>
 	<radialGradient id="halo"><stop stop-color="#ffacc8"/><stop offset="1" stop-color="#fe85ca" stop-opacity="0"/></radialGradient>

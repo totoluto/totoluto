@@ -6,7 +6,7 @@
 	<path d="M125 116l62-3 16-4 42 1-36 2-9 3Z M39 176l51-3 24 2Z M108 187l55-4 21-5 44 3-32 2-20 4Z"/>
 	<path d="M142 147l42-7 36-1-26 2Z M49 164l46-1-40 3Z"/>
 </g>
-<path fill="#8657a0" opacity=".6" d="M0 200l23-4 32 6 21-7 14-1 20-11 5-1 23 11 13 1 24 8 39-14 23 7 50-19 73 30v50H0Z"/>
+<path fill="url(#ridge)" d="M0 200l23-4 32 6 21-7 14-1 20-11 5-1 23 11 13 1 24 8 39-14 23 7 50-19 73 30v50H0Z"/>
 $far
 <!-- Lattice, observation decks and antenna. -->
 <g transform="translate(233 83)">
