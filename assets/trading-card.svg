@@ -21,11 +21,11 @@
 	.rain{animation:fall 3.6s linear infinite}
 	.pulse{animation:pulse 4.7s ease-in-out infinite alternate}
 	.signal{animation:pulse 1.6s ease-in-out infinite alternate}
-	.foil{animation:sweep 29s linear infinite}
+	.foil{animation:sweep 25s linear infinite}
 	@keyframes cross{0%{transform:translateX(-250px)}34%,100%{transform:translateX(370px)}}
 	@keyframes fall{to{transform:translate(-16px,112px)}}
 	@keyframes pulse{to{opacity:.22}}
-	@keyframes sweep{0%,56.897%{transform:translateX(-270px)}68.966%,100%{transform:translateX(640px)}}
+	@keyframes sweep{0%,42.000%{transform:translateX(-270px)}56.000%,100%{transform:translateX(640px)}}
 }
 </style>
 <rect width="360" height="504" fill="url(#sky)"/>

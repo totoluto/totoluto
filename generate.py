@@ -88,9 +88,9 @@ def card():
 def terminal():
 	rng = Random(7)
 	css, prompts, cursor = [], [], []
-	rows = [91, 268, 380, 480]
+	rows = [99, 300, 461]
 	commands, starts = PROFILE['commands'], PROFILE['starts']
-	assert len(commands) == len(starts) == 3
+	assert len(commands) == len(starts) == 2
 
 	def animate(name, frames, easing='steps(1)'):
 		css.append(f'.{name}{{animation:{name} {CYCLE}s {easing} infinite}}')
@@ -132,12 +132,11 @@ def terminal():
 	cursor.append(move(CYCLE - .16, 64, rows[0]))
 	assert len(PROFILE['interests']) == 6
 	animate('caret', cursor)
-	interests = ''.join(f'<text x="{31+i%3*211}" y="{302+i//3*30}">{escape(item)}</text>'
+	interests = ''.join(f'<text x="{31+i%3*211}" y="{347+i//3*40}">{escape(item)}</text>'
 		for i, item in enumerate(PROFILE['interests']))
 	labels = {k: escape(PROFILE[k]) for k in ('name', 'role', 'host', 'location', 'study')}
-	first, second = map(escape, PROFILE['philosophy'])
 	return Template((SRC / 'terminal.svg').read_text()).substitute(COLORS, **labels,
-		first=first, second=second, interests=interests, prompts='\n'.join(prompts), animations='\n'.join(css))
+		interests=interests, prompts='\n'.join(prompts), animations='\n'.join(css))
 
 
 def save(name, width, height, body):

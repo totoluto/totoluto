@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="504" viewBox="0 0 1040 504" role="img">
 <g font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="24" fill="#C0CAF5">
-<title>totoluto@arch — zsh</title>
+<title>totoluto@arch - zsh</title>
 <desc>Software Engineer, Information Security Student. Arch Linux, Hyprland and Zsh. Switzerland.</desc>
 
 <rect x="1" y="1" width="658" height="502" rx="20" fill="#1A1B26" fill-opacity=".99" stroke="#454967" stroke-width="2"/>
@@ -11,29 +11,22 @@
 	<text x="330" y="33" text-anchor="middle">totoluto@arch: ~</text>
 	<text x="630" y="33" text-anchor="end" fill="#BB9AF7">zsh</text>
 </g>
-<path class="prompt0" d="M32 73l10 10-10 10" fill="none" stroke="#9ECE6A" stroke-width="4"/>
-<clipPath id="cmd0"><rect class="type0" x="64" y="67" width="135" height="32"/></clipPath><text class="transcript" x="64" y="91" textLength="135" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd0)" fill="#7DCFFF">fastfetch<tspan fill="#BB9AF7"></tspan></text>
-<path class="prompt1" d="M32 250l10 10-10 10" fill="none" stroke="#9ECE6A" stroke-width="4"/>
-<clipPath id="cmd1"><rect class="type1" x="64" y="244" width="210" height="32"/></clipPath><text class="transcript" x="64" y="268" textLength="210" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd1)" fill="#7DCFFF">ls<tspan fill="#BB9AF7"> ~/interests</tspan></text>
-<path class="prompt2" d="M32 362l10 10-10 10" fill="none" stroke="#9ECE6A" stroke-width="4"/>
-<clipPath id="cmd2"><rect class="type2" x="64" y="356" width="270" height="32"/></clipPath><text class="transcript" x="64" y="380" textLength="270" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd2)" fill="#7DCFFF">cat<tspan fill="#BB9AF7"> philosophy.txt</tspan></text>
-<path class="prompt3" d="M32 462l10 10-10 10" fill="none" stroke="#9ECE6A" stroke-width="4"/>
-<g class="out0">
+<path class="prompt0" d="M32 81l10 10-10 10" fill="none" stroke="#9ECE6A" stroke-width="4"/>
+<clipPath id="cmd0"><rect class="type0" x="64" y="75" width="135" height="32"/></clipPath><text class="transcript" x="64" y="99" textLength="135" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd0)" fill="#7DCFFF">fastfetch<tspan fill="#BB9AF7"></tspan></text>
+<path class="prompt1" d="M32 282l10 10-10 10" fill="none" stroke="#9ECE6A" stroke-width="4"/>
+<clipPath id="cmd1"><rect class="type1" x="64" y="276" width="210" height="32"/></clipPath><text class="transcript" x="64" y="300" textLength="210" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmd1)" fill="#7DCFFF">ls<tspan fill="#BB9AF7"> ~/interests</tspan></text>
+<path class="prompt2" d="M32 443l10 10-10 10" fill="none" stroke="#9ECE6A" stroke-width="4"/>
+<g class="out0" transform="translate(0 19)">
 	<linearGradient id="arch" x2=".6" y2="1"><stop stop-color="#7DCFFF"/><stop offset="1" stop-color="#7AA2F7"/></linearGradient>
 	<path transform="translate(37 116) scale(1.06)" fill="url(#arch)" d="M50 0Q45 15 39 26L50 36 36 30Q20 63 2 92Q22 80 40 76C36 57 43 48 50 48S64 57 60 76Q77 80 98 92L83 67 68 58 80 62Q60 24 50 0"/>
 	<text x="178" y="132" fill="#BB9AF7" font-weight="bold">totoluto<tspan fill="#C0CAF5">@</tspan>arch</text>
-	<text x="178" y="162">Software Engineer <tspan fill="#7AA2F7">·</tspan> Switzerland</text>
+	<text x="178" y="162">Software Engineer <tspan fill="#7AA2F7">-</tspan> Switzerland</text>
 	<text x="178" y="192">Information Security Student</text>
-	<text x="178" y="222" fill="#7DCFFF">Arch Linux · Hyprland · Zsh</text>
+	<text x="178" y="222" fill="#7DCFFF">Arch Linux - Hyprland - Zsh</text>
 </g>
-<g class="out1" fill="#7AA2F7"><text x="31" y="302">development/</text><text x="242" y="302">security/</text><text x="453" y="302">linux/</text><text x="31" y="332">selfhosting/</text><text x="242" y="332">opensource/</text><text x="453" y="332">embedded/</text></g>
-<g class="out2">
-	<text x="31" y="414">Understand the system.</text>
-	<text x="31" y="443">Build the solution.</text>
-</g>
-<g class="caret" transform="translate(64 480)"><rect class="cursor" y="-20" width="14" height="25" fill="#C0CAF5"/></g>
-</g>
-<g transform="translate(680)"><g clip-path="url(#frame)" font-family="Arial, sans-serif" fill="#f4f4ff">
+<g class="out1" fill="#7AA2F7"><text x="31" y="347">development/</text><text x="242" y="347">security/</text><text x="453" y="347">linux/</text><text x="31" y="387">selfhosting/</text><text x="242" y="387">opensource/</text><text x="453" y="387">embedded/</text></g>
+<g class="caret" transform="translate(64 461)"><rect class="cursor" y="-20" width="14" height="25" fill="#C0CAF5"/></g>
+</g><g transform="translate(680)"><g clip-path="url(#frame)" font-family="Arial, sans-serif" fill="#f4f4ff">
 <title>totoluto · TN-001</title>
 <desc>A commuter under a red umbrella watches a train cross the river in Tokyo.</desc>
 <defs>
