@@ -1,0 +1,34 @@
+<g font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="24" fill="$moonlight">
+<title>$name@$host — zsh</title>
+<desc>$role, $study. Arch Linux, Hyprland and Zsh. $location.</desc>
+<style>
+@media (prefers-reduced-motion:no-preference){
+	@keyframes blink{50%{opacity:0}}
+	.cursor{animation:blink 1.1s steps(1) infinite}
+	$animations
+}
+</style>
+<rect x="1" y="1" width="658" height="502" rx="20" fill="$midnight" fill-opacity=".99" stroke="#454967" stroke-width="2"/>
+<path fill="$storm" d="M2 50V21Q2 2 21 2H639Q658 2 658 21V50Z"/>
+<path stroke="#414661" d="M2 50H658"/>
+<g font-size="18">
+	<path d="M27 20l7 6-7 6m11 0h9" stroke="$cyan" fill="none" stroke-width="2.5"/>
+	<text x="330" y="33" text-anchor="middle">$name@$host: ~</text>
+	<text x="630" y="33" text-anchor="end" fill="$lavender">zsh</text>
+</g>
+$prompts
+<g class="out0">
+	<linearGradient id="arch" x2=".6" y2="1"><stop stop-color="$cyan"/><stop offset="1" stop-color="$blue"/></linearGradient>
+	<path transform="translate(37 116) scale(1.06)" fill="url(#arch)" d="M50 0Q45 15 39 26L50 36 36 30Q20 63 2 92Q22 80 40 76C36 57 43 48 50 48S64 57 60 76Q77 80 98 92L83 67 68 58 80 62Q60 24 50 0"/>
+	<text x="178" y="132" fill="$lavender" font-weight="bold">$name<tspan fill="$moonlight">@</tspan>$host</text>
+	<text x="178" y="162">$role <tspan fill="$blue">·</tspan> $location</text>
+	<text x="178" y="192">$study</text>
+	<text x="178" y="222" fill="$cyan">Arch Linux · Hyprland · Zsh</text>
+</g>
+<g class="out1" fill="$blue">$interests</g>
+<g class="out2">
+	<text x="31" y="414">$first</text>
+	<text x="31" y="443">$second</text>
+</g>
+<g class="caret" transform="translate(64 480)"><rect class="cursor" y="-20" width="14" height="25" fill="$moonlight"/></g>
+</g>

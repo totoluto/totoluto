@@ -1,0 +1,61 @@
+<rect width="360" height="504" fill="url(#sky)"/>
+<circle cx="119" cy="156" r="142" fill="url(#halo)"/>
+<g class="pulse">$stars</g>
+<circle cx="119" cy="156" r="63" fill="url(#moon)"/>
+<g fill="#ffe5e0" opacity=".55">
+	<path d="M125 116l62-3 16-4 42 1-36 2-9 3Z M39 176l51-3 24 2Z M108 187l55-4 21-5 44 3-32 2-20 4Z"/>
+	<path d="M142 147l42-7 36-1-26 2Z M49 164l46-1-40 3Z"/>
+</g>
+<path fill="#8657a0" opacity=".6" d="M0 200l23-4 32 6 21-7 14-1 20-11 5-1 23 11 13 1 24 8 39-14 23 7 50-19 73 30v50H0Z"/>
+$far
+<!-- Lattice, observation decks and antenna. -->
+<g transform="translate(233 83)">
+	<path fill="#d54270" d="M0 0 4 61Q7 132 34 165H15Q0 134-15 165H-34Q-7 132-4 61Z"/>
+	<g stroke="#ffb183" fill="none" stroke-width="2">
+		<path d="M-34 165Q-6 126-3 60L0 0 3 60Q6 126 34 165M-20 163Q0 128 20 163M-5 76l11 10-14 12 18 14-26 17 36 12-48 13M5 76-6 86 8 98-10 112 16 129-20 141 28 154"/>
+		<path stroke="#fff1ce" d="M0 8V58M-5 70 5 70M-8 95H8M-15 124H15M-22 143H22" stroke-dasharray="6 4"/>
+	</g>
+	<path fill="#5e274c" stroke="#ff9977" d="M-6 58H6V65H-6ZM-15 107H15L13 117H-13Z"/>
+	<path stroke="#fff1c8" stroke-width="3" d="M-15 109H15M-13 115H13M-6 59H6"/>
+	<g class="signal"><circle r="9" fill="url(#beacon)"/><circle r="2"/></g>
+</g>
+$near
+<path fill="url(#water)" d="M0 266H360V420H0Z"/>
+$reflections
+<g transform="translate(0 248) rotate(-2)">
+	<g class="train" fill="#ecd1ea">
+		<path d="M0 0V-12H211Q223-12 228 0Z"/><path stroke="#e55180" stroke-width="2" d="M0-3H225"/>
+		<path stroke="#403968" stroke-width="5" stroke-dasharray="6 3" d="M1-8H215"/>
+		<path stroke="#292042" stroke-width="3" stroke-dasharray="2 42" d="M0-6H210"/>
+		<circle cx="225" cy="-3" r="3" fill="#fff8ca"/>
+	</g>
+	<path fill="#211e46" d="M0 0H370V11H325L319 17V44H303V17L297 11H193L187 17V41H171V17L165 11H58L52 17V38H36V17L30 11H0Z"/>
+	<path stroke="#ae86ca" d="M0 1H370M0 6H370M0-16H370M0-19H370M36-26V1M171-26V1M303-26V1"/>
+	<path stroke="#ffd5ac" stroke-width="2" stroke-dasharray="3 13" d="M0 9H370"/>
+</g>
+<!-- Riverside apartments and roof furniture. -->
+<path fill="#161632" d="M277 288l15-37h16v-56h15v-49h8v-18h29v195Z"/>
+<path stroke="#8d87dc" fill="none" d="M308 248v-53h16v-49h9v-18h27M334 128V99m-9 11h21m-19-5h16M299 264l56 8"/>
+<path stroke="#f798bc" stroke-width="5" stroke-dasharray="2 4" d="M314 202v42M331 153v45M339 153v61"/>
+<path stroke="#70caff" stroke-width="8" stroke-dasharray="2 6" d="M347 180v78M323 220v32"/>
+<path fill="#191936" d="M360 268 245 284 360 302Z"/>
+<path stroke="#cb8dc8" d="m360 268-115 16 115 18" fill="none"/>
+<g fill="#13142e">
+	<path d="M0 45Q24 111 15 172L0 222V309Q42 220 36 149L70 109 111 86 144 83 123 80 156 54 100 82 77 86 93 53 79 71 65 94 37 112 47 61 30 94Z"/>
+	<path d="M360 61q-41 33-92 12l45 13-36 18 58-17 25 3Z"/>
+</g>
+$blossoms
+<path fill="none" stroke="#191833" stroke-width="1.4" d="M334 106Q378 116 410 110M334 110Q306 158 276 163M334 108Q298 151 276 163M276 156V208m-6-45h13M276 163Q141 222 21 135M276 163Q154 237 21 142"/>
+<path fill="#ffb2c1" d="M89 85q8 1 3 6ZM59 114q4-5 7-4-3 6-7 4M166 81q-6 4-5-3ZM48 189q5-3 8-1-5 5-8 1M289 103q4 1 3 6ZM151 311q5-5 10-3-5 5-10 3"/>
+<g class="rain"><rect x="-20" y="-112" width="420" height="490" fill="url(#drops)"/></g>
+<!-- Rail, umbrella and coat. -->
+<path fill="#101228" d="M0 347 360 370V504H0Z"/>
+<path stroke="#11132e" stroke-width="5" d="M0 305 360 329M0 339 360 359M30 307v45m113-38v48m113-41v49m80-43v49"/>
+<path stroke="#a699ed" d="M0 302 360 326M0 345 360 368"/>
+<path stroke="#201635" stroke-width="2" d="M87 251 101 331"/>
+<path fill="#141329" stroke="#b171a3" d="M86 305q-9-20 4-23 19-2 16 21l12 12 9 44-59-2 6-40Z"/>
+<path fill="#c52c68" d="M36 303Q45 261 87 258Q130 250 148 282Q110 280 36 303"/>
+<path fill="$sakura" d="M36 303Q46 262 87 258Q126 249 148 282Q117 263 36 303"/>
+<path fill="#eb426e" d="M36 303Q50 268 87 258Q64 266 60 294Q78 280 87 258Q109 264 117 284Q120 268 87 258Q124 254 148 282Q130 273 117 284Q102 275 91 288Q76 280 60 294Z"/>
+<path fill="none" stroke="#ffb2ae" stroke-width="1.5" d="M36 303Q45 261 87 258Q130 250 148 282M87 258Q61 268 60 294M87 258Q112 264 117 284"/>
+<path fill="#121328" d="M0 320l37-13 14 31 18-6 10 31H0ZM360 342l-45-15 6 12-18-7 10 22-44-3-20 21h111Z"/>

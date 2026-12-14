@@ -1,0 +1,20 @@
+{
+	"name": "totoluto",
+	"role": "Software Engineer",
+	"focus": "Systems & Security",
+	"serial": "TN-001",
+	"cycle": 29,
+	"finish": 16,
+	"host": "arch",
+	"location": "Switzerland",
+	"study": "Information Security Student",
+	"commands": ["fastfetch", "ls ~/interests", "cat philosophy.txt"],
+	"starts": [0.4, 5.5, 12.4],
+	"interests": ["development/", "security/", "linux/", "selfhosting/", "opensource/", "embedded/"],
+	"philosophy": ["Understand the system.", "Build the solution."],
+	"colors": {
+		"midnight": "#1A1B26", "storm": "#24283B", "blue": "#7AA2F7",
+		"lavender": "#BB9AF7", "cyan": "#7DCFFF", "mint": "#9ECE6A",
+		"moonlight": "#C0CAF5", "sakura": "#F7768E"
+	}
+}

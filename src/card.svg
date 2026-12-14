@@ -1,0 +1,49 @@
+<g clip-path="url(#frame)" font-family="Arial, sans-serif" fill="#f4f4ff">
+<title>$name · $serial</title>
+<desc>A commuter under a red umbrella watches a train cross the river in Tokyo.</desc>
+<defs>
+	<clipPath id="frame"><rect width="360" height="504" rx="21"/></clipPath>
+	<linearGradient id="metal" x2=".55" y2="1">
+		<stop stop-color="$lavender"/><stop offset=".16" stop-color="#fcfaf6"/><stop offset=".3" stop-color="$cyan"/><stop offset=".48" stop-color="#7761ac"/><stop offset=".7" stop-color="#ffd5ed"/><stop offset=".84" stop-color="$lavender"/><stop offset="1" stop-color="$cyan"/>
+	</linearGradient>
+	<linearGradient id="glint">
+		<stop stop-color="$cyan" stop-opacity="0"/><stop offset=".32" stop-color="$cyan" stop-opacity=".09"/><stop offset=".52" stop-color="#fff" stop-opacity=".25"/><stop offset=".6" stop-color="$lavender" stop-opacity=".08"/><stop offset="1" stop-color="$sakura" stop-opacity="0"/>
+	</linearGradient>
+	$gradients
+	$patterns
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+	.train{animation:cross 21s linear -2s infinite}
+	.rain{animation:fall 3.6s linear infinite}
+	.pulse{animation:pulse 4.7s ease-in-out infinite alternate}
+	.signal{animation:pulse 1.6s ease-in-out infinite alternate}
+	.foil{animation:sweep $cycle linear infinite}
+	@keyframes cross{0%{transform:translateX(-250px)}34%,100%{transform:translateX(370px)}}
+	@keyframes fall{to{transform:translate(-16px,112px)}}
+	@keyframes pulse{to{opacity:.22}}
+	@keyframes sweep{0%,$rest%{transform:translateX(-270px)}$end%,100%{transform:translateX(640px)}}
+}
+</style>
+$scene
+<path fill="url(#shade)" d="M0 340H360V504H0Z"/>
+<g font-family="monospace" font-size="15" letter-spacing="2" font-weight="bold">
+	<text x="26" y="42">TOKYO NIGHT</text>
+	<text x="334" y="42" text-anchor="end" fill="url(#metal)">$serial</text>
+</g>
+<text x="24" y="421" font-weight="bold" font-size="49" letter-spacing="-2">$name</text>
+<text x="27" y="451" font-size="20" font-weight="bold">$role</text>
+<text x="27" y="476" fill="$moonlight" font-size="18">$focus</text>
+<!-- Four-point compass cut into a faceted hexagon. -->
+<g transform="translate(305 434)" fill="url(#metal)">
+	<path fill="none" stroke="url(#metal)" stroke-width="1.5" d="M0-32 27-16V16L0 32-27 16V-16Z"/>
+	<path fill-rule="evenodd" d="M0-27Q2-3 22 0Q2 3 0 27Q-2 3-22 0Q-2-3 0-27M0-9 4 0 0 9-4 0Z"/>
+	<path d="m14-18 1.5 4.5L20-12l-4.5 1.5L14-6l-1.5-4.5L8-12l4.5-1.5Z"/>
+</g>
+<g fill="none" stroke="url(#metal)">
+	<rect x="2.5" y="2.5" width="355" height="499" rx="19" stroke-width="5"/>
+	<rect x="10" y="10" width="340" height="484" rx="13" opacity=".65"/>
+	<rect class="pulse" x="5" y="5" width="350" height="494" rx="16" stroke="$cyan" stroke-width="2"/>
+</g>
+<g class="foil" transform="translate(-270)"><path transform="skewX(-24)" fill="url(#glint)" d="M0 0H205V504H0Z" opacity="1"/></g>
+</g>
